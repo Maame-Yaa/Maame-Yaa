@@ -18,7 +18,7 @@ Full Stack Software Engineer based in Virginia. I build backend systems with Pyt
 ## Links
 
 - [LinkedIn](https://linkedin.com/in/mytwumasi)
-- [Resume](https://drive.google.com/drive/u/0/folders/1LzVCF7a5Skt83AYgwh77SERFHxtwaTBJ)
+- [Resume](https://drive.google.com/drive/u/0/folders/19PRQRFbd4Xtgjyzcwm9-lwJWFSNu3RYF)
 
 ## Certifications
 
